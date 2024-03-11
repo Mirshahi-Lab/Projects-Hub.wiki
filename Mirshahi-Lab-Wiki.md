@@ -9,7 +9,7 @@ This wiki can be used for general info about projects, organizing links to paper
 ...
 ###### \#\#\#\#\#\# Smallest Header
 
-Surrounding text in brackets like [[\[\[this\]\]]] creates a link to another wiki page - very useful for project references
+Surrounding text in brackets like [[\[\[this\]\]]] creates a link to another wiki page - very useful for project references  
 Surrounding text with one asterisk makes it *\*italic\**  
 Surrounding text with two asterisks makes it **\*\*bold\*\***  
 Surrounding text with three asterisks makes it ***\*\*\*bold and italic\*\*\****  
