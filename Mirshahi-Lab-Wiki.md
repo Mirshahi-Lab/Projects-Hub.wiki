@@ -16,4 +16,5 @@ Surrounding text with three asterisks makes it ***\*\*\*bold and italic\*\*\****
 
 - \- creates a bullet list  
 1. A number followed by a period creates a numbered list
-- [ ] creates a checkbox
+- [ ] "- [ ]" creates a checkbox
+- [X] "- [X]" creates a checked checkbox
