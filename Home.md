@@ -1,7 +1,7 @@
 # Mirshahi Lab Projects Manager Wiki
 
 This wiki can be used for general info about projects, organizing links to papers and other info that lab members might find interesting or necessary, or just general knowledge things.  
-For example, I might put a page like [[this|jupyter lab setup]] on the wiki for people to reference
+For example, I might put a page like [[this|Jupyter Hub Setup]] on the wiki for people to reference
 # Quick Markdown Guide
 
 # \# Header
