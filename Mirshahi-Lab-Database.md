@@ -19,6 +19,14 @@ gpgcheck = 1
 ```
 Note that it is currently pinned to version 10.5. We can then simply install through `yum`.
 
+## config stuff
+Server system variables are set in `/etc/my.cnf`.
+Port 3306 needs to be opened:
+```
+firewall-cmd --add-port=3306/tcp 
+firewall-cmd --permanent --add-port=3306/tcp
+```
+
 ## Backup/restore
 [`mariabackup` incremental backup and restore](https://mariadb.com/kb/en/incremental-backup-and-restore-with-mariabackup/)
 
