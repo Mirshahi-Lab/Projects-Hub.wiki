@@ -21,6 +21,7 @@ Note that it is currently pinned to version 10.5. We can then simply install thr
 
 ## config stuff
 Server system variables are set in `/etc/my.cnf`.
+
 Port 3306 needs to be opened:
 ```
 firewall-cmd --add-port=3306/tcp 
