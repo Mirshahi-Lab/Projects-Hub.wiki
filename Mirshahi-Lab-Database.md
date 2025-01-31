@@ -32,3 +32,20 @@ firewall-cmd --permanent --add-port=3306/tcp
 [`mariabackup` incremental backup and restore](https://mariadb.com/kb/en/incremental-backup-and-restore-with-mariabackup/)
 
 Because the datadir is located in `/data/block` which is owned by root, sudo is required to use mariabackup. Backups are located in `/nas/Mirshahi_t2/db_backup`, which is inaccessible as root. The workaround is to temporarily mount Mirshahi_t2 over CIFS to perform backup/restore.
+
+Using my account as an example:
+
+```bash
+# Make mount point in home directory
+
+$ mkdir /home/jzluo1/Mirshahi_t2
+
+# Mount the share
+
+$ sudo mount -t cifs -o username=jzluo1,domain=ghs_ntdomain,gid=8315725,uid=8315725,file_mode=0770,dir_mode=0770 //smtgdcisn03-t2smb-research01.geisinger.edu/Mirshahi_t2 /home/jzluo1/Mirshahi_t2
+
+# do the backup process (incremental or full, see the MariaDB link)
+
+# Unmount share when done (or don't, you do you)
+$ sudo umount /home/jzluo1/Mirshahi_t2
+```
